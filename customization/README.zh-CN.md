@@ -21,14 +21,7 @@ feature/*（一次一个功能的开发分支）
 - `main`：仅跟踪 `upstream/main`，禁止直接开发。
 - `custom/main`：长期维护的自定义版本，发布和后续开发均以它为基线。
 - `feature/*`：每项改造从 `custom/main` 新建，完成验证后合并回来。
-- `origin`：预留给你自己的 GitHub/Gitee 私有仓库或 Fork；当前未配置，避免误推到作者仓库。
-
-建议尽快创建自己的远程仓库，然后执行：
-
-```powershell
-git remote add origin <你的仓库地址>
-git push -u origin custom/main
-```
+- `origin`：自有 Fork `https://github.com/CSSRS2662/novelai-image-desktop.git`，`custom/main` 已推送并跟踪该远程分支。
 
 ## 日常开发
 
